@@ -1,0 +1,27 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.env
+.venv/
+
+# Logs and temp files
+*.log
+*.tmp
+plot_*.png  # Training plots
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (optional: uncomment if you want to commit only final models)
+# checkpoints/*.pth

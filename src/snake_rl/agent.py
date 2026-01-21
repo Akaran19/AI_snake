@@ -2,9 +2,9 @@ import torch
 import random
 import numpy as np
 from collections import deque
-from game import SnakeGameAI, Direction, Point
-from model import Linear_QNet, QTrainer
-from helper import plot
+from .game import SnakeGameAI, Direction, Point
+from .model import Linear_QNet, QTrainer
+from .utils import plot
 import heapq  # For priority queue
 
 MAX_MEMORY = 100_000
